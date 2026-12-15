@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "title": "Arrival",
+    "year": 2016,
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "rating": 7.9,
+    "available": true,
+    "credits": {
+      "director": "Denis Villeneuve"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Spirited Away",
+    "year": 2001,
+    "genres": [
+      "Animation",
+      "Fantasy"
+    ],
+    "rating": 8.6,
+    "available": true,
+    "credits": {
+      "director": "Hayao Miyazaki"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Hidden Figures",
+    "year": 2016,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "rating": 7.8,
+    "available": false,
+    "credits": {
+      "director": "Theodore Melfi"
+    }
+  },
+  {
+    "id": 4,
+    "title": "The Martian",
+    "year": 2015,
+    "genres": [
+      "Science Fiction",
+      "Adventure"
+    ],
+    "rating": 8,
+    "available": true,
+    "credits": {
+      "director": "Ridley Scott"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Paddington 2",
+    "year": 2017,
+    "genres": [
+      "Comedy",
+      "Family"
+    ],
+    "rating": 7.8,
+    "available": true,
+    "credits": {
+      "director": "Paul King"
+    }
+  },
+  {
+    "id": 6,
+    "title": "Moon",
+    "year": 2009,
+    "genres": [
+      "Science Fiction",
+      "Mystery"
+    ],
+    "rating": 7.8,
+    "available": false,
+    "credits": {
+      "director": "Duncan Jones"
+    }
+  }
+]
